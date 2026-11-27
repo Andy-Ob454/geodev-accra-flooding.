@@ -47,3 +47,8 @@ Week 9: [summary.py](summary.py) uses functions to summarise the length of the 1
 ## Month 2 reflection
 
 The idea that finally clicked for me was functions: instead of repeating the same loop for each column, I wrote it once in summarise_column and reused it for every column. Something still fuzzy is writing loops from scratch to solve a task without checking my notes. Running summary.py on my 110 flooded road segments from Month 1 gave an average length of 126.86 m, which matches my Month 1 total of 13.95 km. The data is clean, but it is not complex, so it only shows basic counts and averages, and the next analytical steps, such as spatial joins and raster analysis in Month 3, will need more than these simple summaries.
+
+
+## Month 3: Geospatial Python Automation
+- Week 10: Geopandas. Loaded, checked, joined and mapped. 
+Did not get enough files from my project to practice these analytical steps. 
